@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boka!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="container">
+    <header class="item a">
+        <h1 class="headline">Boka!</h1>
+    </header>
+
+    <nav class="item b">
+        <a href="index.html">Hem</a>
+        <a href="boka.html" class="nu-på">Boka</a>
+        <a href="Kontakt.html">Kontakt</a>
+        <a href="Mat.html">Resturang</a>
+        <a href="hitta.html">Hitta hit!</a>
+    </nav>
+
+    <main class="item c">
+        <form class="item a2" action="https://httpbin.org/post" method="POST">
+            <fieldset>
+                <legend>Bokningsinformation</legend>
+                <div class="form-svar">
+                    <div><label for="name">Namn:</label></div>
+                    <input type="text" id="name" name="name" required maxlength="50">
+                </div>
+                <div class="form-svar">
+                    <div><label for="email">E-post:</label></div>
+                    <input type="email" id="email" name="email" required maxlength="50">
+                </div>
+
+                <div class="form-svar">
+                    <div><label for="telnr">telefonnummer:</label></div>
+                    <input type="number" id="telnr" name="telnr">
+                </div>
+
+                <div class="form-svar">
+                    <div><label for="date">Datum:</label></div>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-svar">
+                    <div><label for="guests">Antal gäster:</label></div>
+                    <input type="number" id="guests" name="guests" min="1" max="10" required>
+                </div>
+
+                <div class="form-svar">
+                    <div><label for="rum">Välj rum:</label></div>
+                    <select name="rum" id="rum">
+                        <option value="enkel">Enkelrum</option>
+                        <option value="dubbel">Dubbelrum</option>
+                        <option value="suite">Suite</option>
+                    </select>
+                    <div class="form-svar">
+                        <div><label for="övrigt">Övriga önskemål:</label></div>
+                        <textarea id="övrigt" name="övrigt" maxlength="200"></textarea>
+                    </div>
+                </div>
+
+            </fieldset>
+            <div class="form-svar">
+                <button type="submit">Boka</button>
+            </div>
+        </form>
+    </main>
+    <footer class="item d">
+        <p>Hotell Wilmer / Bogatan 1 / 123 45 Bostad / 070-928 12 34</p>
+    </footer>
+</body>
+
+</html>
